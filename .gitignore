@@ -1,0 +1,15 @@
+# 특정 데이터 폴더 전체 제외
+data_clean/
+dataset/
+dataset_org/
+leaderboard_submission/
+outputs/
+leaderboard/
+
+*.zip
+.ipynb_checkpoints/
+*.tar.gz
+*.zip
+*.pth
+
+OrbitRescue_code_v4/
